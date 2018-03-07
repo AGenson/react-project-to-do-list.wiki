@@ -1,4 +1,4 @@
-![sdf](./readme.png)
+![sdf](https://github.com/AGenson/react-project-to-do-list/raw/master/readme.png)
 
 # react-project-to-do-list
 
